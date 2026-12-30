@@ -14,7 +14,9 @@ Hello from Jarvis kernel module!
 - Permission to load and remove kernel modules (usually root or `sudo`)
 
 ## how to use
-- Type `python3 menu.py`
+```text 
+text python3 menu.py
+```
   
 ## Project files
 
