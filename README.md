@@ -12,6 +12,7 @@ Hello from Jarvis kernel module!
 - Linux with kernel headers for the kernel you are currently running
 - `make` and a C compiler
 - Permission to load and remove kernel modules (usually root or `sudo`)
+- python
 
 ## how to use
 Run this command:
