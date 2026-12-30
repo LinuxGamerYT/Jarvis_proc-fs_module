@@ -15,7 +15,7 @@ Hello from Jarvis kernel module!
 
 ## how to use
 ```text 
-text python3 menu.py
+python3 menu.py
 ```
   
 ## Project files
